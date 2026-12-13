@@ -12,6 +12,14 @@ The project also compares two machine learning models and a lexicon-based sentim
 
 ---
 
+## 🗂️ Dataset
+
+- **File:** `Amazon_reviews_dataset.csv`
+- **Size:** 60,889 reviews across multiple product categories
+- **Columns:** `Unique_ID`, `Category`, `Review_Header`, `Review_text`, `Rating`, `Own_Rating`
+
+---
+
 ## 🚀 Features
 
 - Data Cleaning & Text Preprocessing
@@ -115,22 +123,35 @@ Amazon-Review-Sentiment-Analysis/
 
 ## ▶️ How to Run
 
-1. Clone this repository.
+**Option A: Google Colab (recommended)**
+
+1. Open `Amazon_Review_Sentiment_Analysis.ipynb` in Google Colab.
+2. Upload `Amazon_reviews_dataset.csv` to the `/content/` folder.
+3. Make sure the dataset path in the notebook is:
+
+```python
+CSV_PATH = "/content/Amazon_reviews_dataset.csv"
+```
+
+4. Run all cells.
+
+**Option B: Run locally**
+
+1. Clone this repository:
+
+```bash
+git clone https://github.com/chlohith06/Amazon-Review-Sentiment-Analysis.git
+cd Amazon-Review-Sentiment-Analysis
+```
+
 2. Install the required libraries:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Open the notebook:
-
-```
-Amazon_Review_Sentiment_Analysis.ipynb
-```
-
-4. Update the dataset path if required.
-
-5. Run all cells.
+3. Open the notebook in Jupyter and change `CSV_PATH` to `"Amazon_reviews_dataset.csv"`.
+4. Run all cells.
 
 ---
 
@@ -147,8 +168,7 @@ Amazon_Review_Sentiment_Analysis.ipynb
 
 ## 👨‍💻 Author
 
-**Lohith Chinni**
+**Chinni Lohith**
 
-GitHub: https://github.com/chlohith06
-
-"Upload Amazon_reviews_dataset.csv to /content/ in Colab before running."
+- GitHub: https://github.com/chlohith06
+- LinkedIn: https://www.linkedin.com/in/chinni-lohith-66b247452
