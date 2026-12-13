@@ -151,4 +151,4 @@ Amazon_Review_Sentiment_Analysis.ipynb
 
 GitHub: https://github.com/chlohith06
 
-LinkedIn: https://www.linkedin.com/in/lohith-chinni-155973322
+"Upload Amazon_reviews_dataset.csv to /content/ in Colab before running."
